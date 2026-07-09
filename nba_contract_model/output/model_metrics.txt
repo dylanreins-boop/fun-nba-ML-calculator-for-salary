@@ -1,6 +1,0 @@
-Best model: random_forest
-CV R^2 scores: {'ridge': np.float64(0.5050952759863769), 'random_forest': np.float64(0.6177399542688506), 'gradient_boosting': np.float64(0.5763530984233887)}
-Test R^2 (log-salary): 0.5542
-Test MAE (log-salary): 0.6116
-Test MAE (dollars): $5,318,379
-N players (train+test): 395
